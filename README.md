@@ -8,6 +8,16 @@ Desarrollado con **PlatformIO** y simulable en **Wokwi**.
 
 ---
 
+## 🖼️ Simulación en Wokwi
+
+![Simulación del marcador Scoreboard Arduino Padel en Wokwi](images/scoreboard-arduino-padel.jpeg)
+
+> Imagen del circuito simulado en **Wokwi** (displays de 7 segmentos, LCD 1602, pulsadores y switch de modo).
+
+> 🔗 **Sitio oficial del proyecto en Wokwi:** https://wokwi.com/projects/443537059960865793
+
+---
+
 ## 📖 Descripción del proyecto
 
 El sistema controla un marcador deportivo que muestra en tiempo real:
@@ -45,6 +55,8 @@ Scoreboard Tenis-Padel/
 ├── platformio.ini            # Configuración de PlatformIO (board + librerías)
 ├── wokwi.toml                # Config del simulador Wokwi (firmware)
 ├── diagram.json              # Circuito Wokwi (componentes y conexiones)
+├── images/
+│   └── scoreboard-arduino-padel.jpeg  # Imagen del circuito en Wokwi
 ├── .gitignore
 └── README.md
 ```
