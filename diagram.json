@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "author": "AnonEngineering",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-mega", "id": "mega", "top": 144.6, "left": -426, "attrs": {} },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg1",
+      "top": -292.62,
+      "left": 91.48,
+      "attrs": { "common": "cathode", "color": "yellow" }
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg2",
+      "top": -292.62,
+      "left": 177.88,
+      "attrs": { "digits": "2", "common": "cathode", "color": "yellow" }
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg3",
+      "top": -291.78,
+      "left": 317.36,
+      "attrs": { "digits": "2", "common": "cathode", "color": "yellow" }
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg4",
+      "top": -81.42,
+      "left": 91.48,
+      "attrs": { "common": "cathode", "color": "yellow" }
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg5",
+      "top": -81.42,
+      "left": 177.88,
+      "attrs": { "digits": "2", "common": "cathode", "color": "yellow" }
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg6",
+      "top": -80.58,
+      "left": 317.36,
+      "attrs": { "digits": "2", "common": "cathode", "color": "yellow" }
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": -233.6,
+      "left": -388,
+      "attrs": { "pins": "i2c" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "txt1",
+      "top": -278.4,
+      "left": -268.8,
+      "attrs": { "text": "Player 1/ Player 2" }
+    },
+    { "type": "wokwi-text", "id": "txt2", "top": -412.8, "left": 96, "attrs": { "text": "Sets" } },
+    {
+      "type": "wokwi-text",
+      "id": "txt3",
+      "top": -412.8,
+      "left": 202.6,
+      "attrs": { "text": "Games" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "txt4",
+      "top": -412.8,
+      "left": 345.6,
+      "attrs": { "text": "Points" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 198.2,
+      "left": 144,
+      "attrs": { "color": "blue", "label": "Player 1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": 198.2,
+      "left": 278.4,
+      "attrs": { "color": "white", "label": "Player 2" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn3",
+      "top": 73.4,
+      "left": 86.4,
+      "attrs": { "color": "black", "label": "Set" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn4",
+      "top": 73.4,
+      "left": 201.6,
+      "attrs": { "color": "green", "label": "Game", "xray": "" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn5",
+      "top": 63.8,
+      "left": 336,
+      "attrs": { "color": "red", "label": "Point" }
+    },
+    { "type": "wokwi-vcc", "id": "vcc1", "top": -354.44, "left": -355.2, "attrs": {} },
+    { "type": "wokwi-gnd", "id": "gnd1", "top": -288, "left": -355.8, "attrs": {} },
+    { "type": "wokwi-gnd", "id": "gnd2", "top": 240, "left": 210.6, "attrs": {} },
+    { "type": "wokwi-gnd", "id": "gnd3", "top": 240, "left": 345, "attrs": {} },
+    { "type": "wokwi-gnd", "id": "gnd4", "top": 115.2, "left": 153, "attrs": {} },
+    { "type": "wokwi-gnd", "id": "gnd5", "top": 115.2, "left": 268.2, "attrs": {} },
+    { "type": "wokwi-gnd", "id": "gnd6", "top": 115.2, "left": 402.6, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn6",
+      "top": 217.4,
+      "left": 374.4,
+      "attrs": { "color": "grey", "label": "Reset Score" }
+    },
+    { "type": "wokwi-gnd", "id": "gnd7", "top": 259.2, "left": 441, "attrs": {} },
+    {
+      "type": "wokwi-text",
+      "id": "text1",
+      "top": -268.8,
+      "left": 451.2,
+      "attrs": { "text": "Player 1" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text2",
+      "top": -57.6,
+      "left": 432,
+      "attrs": { "text": "Player 2" }
+    },
+    { "type": "wokwi-slide-switch", "id": "sw1", "top": 378.8, "left": -179.3, "attrs": {} },
+    {
+      "type": "wokwi-text",
+      "id": "text3",
+      "top": 355.2,
+      "left": -307.2,
+      "attrs": { "text": "Switch Modo de partido" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text4",
+      "top": 489.6,
+      "left": -240,
+      "attrs": { "text": "Punto Oro / Punto Tradicional" }
+    },
+    { "type": "wokwi-gnd", "id": "gnd8", "top": 432, "left": -144.6, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 479.2,
+      "left": -421,
+      "rotate": 270,
+      "attrs": { "color": "blue" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 412,
+      "left": -421,
+      "rotate": 270,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text5",
+      "top": 528,
+      "left": -441.6,
+      "attrs": { "text": "Punto Estandar" }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "text6",
+      "top": 384,
+      "left": -441.6,
+      "attrs": { "text": "Punto Oro" }
+    }
+  ],
+  "connections": [
+    [ "lcd1:VCC", "vcc1:VCC", "red", [ "h-28.8", "v-115.1", "h48" ] ],
+    [ "lcd1:GND", "gnd1:GND", "black", [ "h-19.2", "v-96", "h38.4" ] ],
+    [ "lcd1:SCL", "mega:21", "orange", [ "v0.3", "h-19.2", "v268.8", "h314.95" ] ],
+    [ "lcd1:SDA", "mega:20", "gold", [ "v0.2", "h-28.8", "v288", "h315.05" ] ],
+    [ "mega:6", "sevseg6:DIG1", "gray", [ "v-115.2", "h254.8", "v-192", "h336" ] ],
+    [ "mega:5", "sevseg5:DIG2", "gray", [ "v-105.6", "h254.9", "v-192", "h196.52" ] ],
+    [ "mega:4", "sevseg5:DIG1", "gray", [ "v-96", "h255", "v-192", "h177.32" ] ],
+    [ "mega:3", "sevseg4:COM.2", "gray", [ "v-86.4", "h255.1", "v-192", "h57.6" ] ],
+    [ "mega:7", "sevseg6:DIG2", "gray", [ "v-124.8", "h255.2", "v-192", "h355.2" ] ],
+    [ "mega:8", "sevseg1:COM.2", "gray", [ "v-134.4", "h249", "v-355.2", "h115.2" ] ],
+    [ "mega:9", "sevseg2:DIG1", "gray", [ "v-144", "h248.9", "v-355.2", "h234.92" ] ],
+    [ "mega:10", "sevseg2:DIG2", "gray", [ "v-153.6", "h249.3", "v-355.2", "h254.12" ] ],
+    [ "mega:11", "sevseg3:DIG1", "gray", [ "v-163.2", "h249.2", "v-355.2", "h393.6" ] ],
+    [ "mega:12", "sevseg3:DIG2", "gray", [ "v-172.8", "h249.6", "v-355.2", "h412.8" ] ],
+    [ "sevseg1:A", "sevseg2:A", "black", [ "v-27.96", "h81.32" ] ],
+    [ "sevseg2:A", "sevseg3:A", "black", [ "v-27.96", "h139.48" ] ],
+    [ "sevseg4:A", "sevseg5:A", "black", [ "v-27.96", "h81.32" ] ],
+    [ "sevseg5:A", "sevseg6:A", "black", [ "v-27.96", "h139.48" ] ],
+    [ "sevseg4:B", "sevseg5:B", "#8f4814", [ "v-18.36", "h81.32" ] ],
+    [ "sevseg5:B", "sevseg6:B", "#8f4814", [ "v-18.36", "h139.48" ] ],
+    [ "sevseg4:C", "sevseg5:C", "red", [ "v19.2", "h86.4" ] ],
+    [ "sevseg5:C", "sevseg6:C", "red", [ "v19.2", "h139.48" ] ],
+    [ "sevseg4:D", "sevseg5:D", "orange", [ "v28.8", "h134.4" ] ],
+    [ "sevseg5:D", "sevseg6:D", "orange", [ "v28.8", "h139.48", "v-9.6" ] ],
+    [ "sevseg4:E", "sevseg5:E", "gold", [ "v38.4", "h134.4" ] ],
+    [ "sevseg5:E", "sevseg6:E", "gold", [ "v38.4", "h139.48" ] ],
+    [ "sevseg4:F", "sevseg5:F", "green", [ "v-37.56", "h134.4" ] ],
+    [ "sevseg5:F", "sevseg6:F", "green", [ "v-37.56", "h139.48" ] ],
+    [ "sevseg4:G", "sevseg5:G", "blue", [ "v-18.36", "h-19.2", "v134.4", "h172.8" ] ],
+    [ "sevseg6:G", "sevseg5:G", "blue", [ "h0", "v47.16", "h-144" ] ],
+    [ "sevseg1:B", "sevseg2:B", "#8f4814", [ "v-18.36", "h81.32" ] ],
+    [ "sevseg3:B", "sevseg2:B", "#8f4814", [ "v-19.2", "h-139.48" ] ],
+    [ "sevseg1:C", "sevseg2:C", "red", [ "v19.2", "h76.8" ] ],
+    [ "sevseg2:C", "sevseg3:C", "red", [ "v19.2", "h139.48" ] ],
+    [ "sevseg1:D", "sevseg2:D", "orange", [ "v28.8", "h124.8" ] ],
+    [ "sevseg2:D", "sevseg3:D", "orange", [ "v28.8", "h139.48" ] ],
+    [ "sevseg1:E", "sevseg2:E", "gold", [ "v38.4", "h134.4" ] ],
+    [ "sevseg2:E", "sevseg3:E", "gold", [ "v38.4", "h139.48" ] ],
+    [ "sevseg1:F", "sevseg2:F", "green", [ "v-37.56", "h134.4" ] ],
+    [ "sevseg2:F", "sevseg3:F", "green", [ "v-37.56", "h139.48" ] ],
+    [ "sevseg1:G", "sevseg2:G", "blue", [ "v-18.36", "h-19.2", "v134.4", "h172.8" ] ],
+    [ "sevseg2:G", "sevseg3:G", "blue", [ "h0.25", "v48", "h139.23" ] ],
+    [ "mega:23", "btn3:1.l", "black", [ "v1.1", "h122.2", "v-76.8" ] ],
+    [ "mega:25", "btn4:1.l", "green", [ "v0.95", "h237.4", "v-86.4" ] ],
+    [ "mega:27", "btn5:1.l", "red", [ "v1.05", "h371.8", "v-96" ] ],
+    [ "btn2:1.l", "mega:29", "gray", [ "h-38.4", "v-20.35" ] ],
+    [ "btn1:1.l", "mega:31", "blue", [ "h-76.8", "v-10.6" ] ],
+    [ "sevseg1:B", "sevseg4:B", "#8f4814", [ "v-18.36", "h19.2", "v211.2", "h-19.2" ] ],
+    [ "sevseg1:A", "sevseg4:A", "black", [ "v-27.96", "h19.2", "v211.2", "h-19.2" ] ],
+    [ "sevseg1:C", "sevseg4:C", "red", [ "v19.2", "h38.4", "v211.2", "h-38.4" ] ],
+    [ "sevseg3:D", "sevseg6:D", "orange", [ "v27.96", "h-67.2", "v211.2", "h67.2" ] ],
+    [ "sevseg3:E", "sevseg6:E", "gold", [ "v37.56", "h-67.2", "v211.2", "h67.2" ] ],
+    [ "sevseg3:F", "sevseg6:F", "green", [ "v-38.4", "h48", "v211.2", "h-48" ] ],
+    [ "sevseg3:G", "sevseg6:G", "blue", [ "h0", "v47.16", "h38.4", "v211.2", "h-38.4" ] ],
+    [
+      "mega:41",
+      "sevseg6:G",
+      "blue",
+      [ "v1.1", "h151", "v67.2", "h364.8", "v-278.25", "h-76.8" ]
+    ],
+    [
+      "mega:43",
+      "sevseg6:E",
+      "gold",
+      [ "v1.2", "h141.4", "v67.2", "h384", "v-297.7", "h-105.6" ]
+    ],
+    [
+      "mega:45",
+      "sevseg6:D",
+      "orange",
+      [ "v1.05", "h131.8", "v67.2", "h403.2", "v-316.65", "h-105.6" ]
+    ],
+    [
+      "mega:47",
+      "sevseg6:C",
+      "red",
+      [ "v1.15", "h122.2", "v67.2", "h422.4", "v-336.1", "h-144" ]
+    ],
+    [ "mega:51", "sevseg6:A", "black", [ "v1", "h103", "v67.2", "h460.8", "v-470.4", "h-163.2" ] ],
+    [
+      "mega:49",
+      "sevseg6:B",
+      "#8f4814",
+      [ "v1.1", "h112.6", "v67.2", "h441.6", "v-451.15", "h-144" ]
+    ],
+    [
+      "mega:53",
+      "sevseg6:F",
+      "green",
+      [ "v1.1", "h93.4", "v67.2", "h480", "v-489.6", "h-134.4" ]
+    ],
+    [ "gnd4:GND", "btn3:2.r", "black", [ "v-9.6" ] ],
+    [ "gnd5:GND", "btn4:2.r", "black", [ "v-9.6" ] ],
+    [ "gnd6:GND", "btn5:2.r", "black", [ "v-9.6" ] ],
+    [ "gnd2:GND", "btn1:2.r", "black", [ "v-9.6" ] ],
+    [ "gnd3:GND", "btn2:2.r", "black", [ "v-9.6" ] ],
+    [ "btn6:2.r", "gnd7:GND", "black", [ "h0" ] ],
+    [
+      "btn6:1.l",
+      "mega:33",
+      "violet",
+      [ "h-9.6", "v76.8", "h-259.2", "v-86.4", "h-124.8", "v-9.6", "h-35.8" ]
+    ],
+    [ "sw1:3", "mega:34", "green", [ "h38.6", "v-193.2" ] ],
+    [ "sw1:1", "mega:38", "green", [ "v67.2", "h67.2", "v-241.15" ] ],
+    [ "sw1:2", "gnd8:GND", "black", [ "v19.2", "h28.9" ] ],
+    [ "led2:C", "gnd8:GND", "black", [ "h249.6", "v-10" ] ],
+    [ "led1:C", "led2:C", "black", [ "h19.2", "v-67.6" ] ],
+    [ "led2:A", "mega:48", "gold", [ "h57.6", "v-153.6" ] ],
+    [ "led1:A", "mega:46", "violet", [ "h9.6", "v-48", "h-57.6", "v-38.4", "h96", "v-144" ] ]
+  ],
+  "dependencies": {}
+}
